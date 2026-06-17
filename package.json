@@ -16,7 +16,7 @@
         "build:browser": "esbuild src/kutil.js --bundle --minify --global-name=kutil --outfile=dist/kutil.min.js"
     },
     "devDependencies": {
-        "esbuild": "^0.23.1",
+        "esbuild": "^0.28.1",
         "jsdom": "^20.0.3"
     },
     "repository": {
